@@ -11,7 +11,7 @@ The clean-up phases are used to collect information from functional coverage mon
 
 **Sr No.** | **Arrays Types**         | **Description**                                                                   |  **Execution Approach**   | **Phase type** |
 |---|------------------------------------------ | -----------------------------------------------------------------------------------|---------------- |-----|
-1|[Extract phase]() | Extracts data and final state information from scoreboard and testbench components. | Bottom to Top | Function |   
+1|[Extract phase](https://github.com/ShahidShann/Clean-up-phase/wiki/Clean-up-phases#extract-phase) | Extracts data and final state information from scoreboard and testbench components. | Bottom to Top | Function |   
 2|[Check phase]() | Checks DUT behavior and identity for any error that occurred during the execution of the testbench. | Bottom to Top | Function | 
 3|[Report phase]() | Used to display simulation results. It can also write results to the file.| Bottom to Top | Function |
 4|[Final phase]() |  Used to complete any outstanding actions that are yet to be completed in the testbench.| Bottom to Top | Function |  
