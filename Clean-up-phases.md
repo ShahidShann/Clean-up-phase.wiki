@@ -33,6 +33,24 @@ This phase is used to display the results of the simulation or to write the resu
 
 ## Final phase
 
-Used to complete any outstanding actions(like closing files and terminate co-simulation engines) that are yet to be completed in the testbench.
+Used to complete any outstanding actions(like closing files and terminate co-simulation engines) that are yet to be completed in the testbench.  
+
+
+
+**Code snippet**:-  
+
+
+
+
+
+**Output**:-  
+
+
+
+
+**GitHub lab link**:-
+**Github Logfile link**:-  
+
+
 
 
