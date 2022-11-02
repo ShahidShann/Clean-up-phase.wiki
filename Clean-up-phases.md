@@ -5,8 +5,8 @@ The clean-up phases are used to collect information from functional coverage mon
 
 ## Cheat sheet of clean up phases  
 
-**Sr No.** | **Arrays Types**         | **Description**                                                                   |  **Execution Approach**   |
-|---|------------------------------------------ | -----------------------------------------------------------------------------------|---------------- |
+**Sr No.** | **Arrays Types**         | **Description**                                                                   |  **Execution Approach**   | **Phase type** |
+|---|------------------------------------------ | -----------------------------------------------------------------------------------|---------------- |-----|
 1|[Extract phase]() | Used to retrieve and process the information from functional coverage monitors and scoreboards. This phase may also calculate any statistical information that will be used by report phase. | Bottom to Top |     
 2|[Check phase]() | Checks DUT behavior and identity for any error that occurred during the execution of the testbench. | Bottom to Top | 
 3|[Report phase]() | Used to display simulation results. It can also write results to the file.| Bottom to Top |
