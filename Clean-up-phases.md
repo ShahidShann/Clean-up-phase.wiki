@@ -16,6 +16,23 @@ The clean-up phases are used to collect information from functional coverage mon
 3|[Report phase]() | Used to display simulation results. It can also write results to the file.| Bottom to Top | Function |
 4|[Final phase]() |  Used to complete any outstanding actions that are yet to be completed in the testbench.| Bottom to Top | Function |  
 
-          Table-1 Cheat Sheet 
+          Table-1 Cheat Sheet   
+
+
+## Extract phase
+
+This phase is used to retrieve and process the information from functional coverage monitors and scoreboards. This phase may also calculate any statistical information that will be used by report phase.  
+
+## Check phase  
+
+This phase is used to check that the DUT behaved correctly and to identify any errors that may have occurred during the execution of the test bench.
+
+## Report phase
+
+This phase is used to display the results of the simulation or to write the results to file.  
+
+## Final phase
+
+Used to complete any outstanding actions(like closing files and terminate co-simulation engines) that are yet to be completed in the testbench.
 
 
