@@ -7,9 +7,9 @@ The clean-up phases are used to collect information from functional coverage mon
 
 **Sr No.** | **Arrays Types**         | **Description**                                                                   |  **Execution Approach**   |
 |---|------------------------------------------ | -----------------------------------------------------------------------------------|---------------- |
-1|[Extract phase]() |  |       
-2|[Check phase]() |  | 
-3|[Report phase]() | |
-4|[Final phase]() |  |
+1|[Extract phase]() |  | Bottom to Top |     
+2|[Check phase]() |  | Bottom to Top | 
+3|[Report phase]() | | Bottom to Top |
+4|[Final phase]() |  | Bottom to Top |
 
 
