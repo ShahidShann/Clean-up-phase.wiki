@@ -21,21 +21,68 @@ The clean-up phases are used to collect information from functional coverage mon
 
 ## Extract phase
 
-This phase is used to retrieve and process the information from functional coverage monitors and scoreboards. This phase may also calculate any statistical information that will be used by report phase.  
+This phase is used to retrieve and process the information from functional coverage monitors and scoreboards. This phase may also calculate any statistical information that will be used by report phase.   
+
+**Code snippet**:-  
+```
+virtual function void extract_phase (uvm_phase phase);
+   super.extract_phase(phase);
+   `uvm_info("extract",$sformatf("All values of y in queue q are %0p",q),UVM_LOW)
+   
+endfunction
+``` 
 
 ## Check phase  
 
-This phase is used to check that the DUT behaved correctly and to identify any errors that may have occurred during the execution of the test bench.
+This phase is used to check that the DUT behaved correctly and to identify any errors that may have occurred during the execution of the test bench.  
+
+**Code snippet **:-  
+```
+virtual function void check_phase(uvm_phase phase);
+
+   super.check_phase(phase);
+   if(count_for_randomization == req.value)
+      `uvm_info("check","All randomized values recieved",UVM_LOW)
+   else
+      `uvm_info("check","Some randomized values are missing",UVM_LOW)
+
+endfunction
+```      
 
 ## Report phase
 
 This phase is used to display the results of the simulation or to write the results to file.  
 
+**Code snippet**:-  
+```
+virtual function void report_phase(uvm_phase phase);
+
+   super.report_phase(phase);
+   file = $fopen("report_for_driver","w");
+   $fdisplay(file,"Total no of randomizations happend are %0d",count_for_randomization);
+   $fdisplay(file,"All randomized values of a are %0d",req.a);
+   $fdisplay(file,"All randomized values of b are %0d",req.b);
+   $fdisplay(file,"Outputs of y are %0p",q);
+   $fclose(file);
+
+endfunction
+```  
+
 ## Final phase
 
 Used to complete any outstanding actions(like closing files and terminate co-simulation engines) that are yet to be completed in the testbench.  
 
+**Code snippet**:-  
+```
+virtual function void final_phase(uvm_phase phase);
+    	
+   super.final_phase(phase);
+   `uvm_info("final","final phase is working",UVM_LOW)
+    
+endfunction  
+```
 
+## Example  
 
 **Code snippet**:-  
 ``` 
