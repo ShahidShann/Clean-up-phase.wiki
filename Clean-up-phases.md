@@ -45,7 +45,9 @@ Used to complete any outstanding actions(like closing files and terminate co-sim
 
 **Output**:-  
 
+![op_cl_ph](https://user-images.githubusercontent.com/110398433/199653238-4f0af344-1daf-484c-9806-3faf07263cb3.png)  
 
+          Fig- Output of all clean up phases
 
 
 **GitHub lab link**:-  
