@@ -36,7 +36,7 @@ endfunction
 
 This phase is used to check that the DUT behaved correctly and to identify any errors that may have occurred during the execution of the test bench.  
 
-**Code snippet **:-  
+**Code snippet**:-  
 ```
 virtual function void check_phase(uvm_phase phase);
 
